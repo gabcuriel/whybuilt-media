@@ -1,0 +1,18 @@
+# Media inputs for the videos this repository builds.
+# Fetches a short list of freely licensed files and records every licence; optional one-frame Blender test.
+# Free standard runner, public repository, started by hand through media/job.json. Results: branch "media-out".
+name: media
+on:
+  push:
+    branches: [main]
+    paths: ["media/job.json"]
+permissions:
+  contents: write
+concurrency: media
+jobs:
+  media:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash media/run.sh
