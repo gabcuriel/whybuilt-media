@@ -1,0 +1,132 @@
+// Why It Works : publication et statistiques YouTube, avec les API officielles de Google.
+// Droits demandés : envoyer des vidéos, lire la chaîne, lire les statistiques. Rien ne peut être supprimé ni modifié.
+const CHAINE = 'UCdJwmbAceImUQNttNZIkeUw';
+const SOURCE = 'https://gabcuriel.github.io/whybuilt-media/';
+const FILE_ATTENTE = SOURCE + 'youtube/queue.json';
+const MORCEAU = 16 * 1024 * 1024;
+
+// 1. À lancer une seule fois : vérifie la chaîne, prépare les feuilles et les horaires.
+function installer() {
+  const c = lire_('youtube/v3/channels?part=snippet,statistics&mine=true').items || [];
+  if (!c.length) throw new Error('Aucune chaîne trouvée pour ce compte Google.');
+  if (c[0].id !== CHAINE) throw new Error('Mauvaise chaîne : ' + c[0].snippet.title + '. Rien n’a été installé.');
+  feuille_('Videos'); feuille_('Chaine'); feuille_('Statistiques');
+  arreter();
+  ScriptApp.newTrigger('publier').timeBased().everyHours(1).create();
+  ScriptApp.newTrigger('statistiques').timeBased().everyDays(1).atHour(21).create();
+  statistiques();
+  Logger.log('Installation réussie sur la chaîne ' + c[0].snippet.title);
+}
+
+// Coupe tout : plus aucune publication ni lecture automatique.
+function arreter() { ScriptApp.getProjectTriggers().forEach(t => ScriptApp.deleteTrigger(t)); }
+
+// 2. Toutes les heures : envoie les vidéos approuvées, en privé, avec leur heure de publication.
+function publier() {
+  const verrou = LockService.getScriptLock();
+  if (!verrou.tryLock(1000)) return;
+  try {
+    const r = UrlFetchApp.fetch(FILE_ATTENTE + '?t=' + Date.now(), { muteHttpExceptions: true });
+    if (r.getResponseCode() !== 200) return;
+    const f = feuille_('Videos'), faits = f.getDataRange().getValues().map(l => String(l[0]));
+    const v = (JSON.parse(r.getContentText()).videos || []).find(x => x.approuvee === true && !faits.includes(String(x.id)));
+    if (!v) return;
+    // La ligne est écrite avant l'envoi : une vidéo n'est donc jamais envoyée deux fois.
+    f.appendRow([v.id, v.titre, v.publication, 'envoi commencé', '', new Date().toISOString()]);
+    SpreadsheetApp.flush();
+    const ligne = f.getLastRow();
+    try {
+      const id = envoyer_(v);
+      f.getRange(ligne, 4, 1, 2).setValues([['programmée', id]]);
+    } catch (e) {
+      f.getRange(ligne, 4).setValue('À VÉRIFIER : ' + String(e.message || e).slice(0, 300));
+    }
+  } finally { verrou.releaseLock(); }
+}
+
+function envoyer_(v) {
+  if (String(v.fichier).indexOf(SOURCE) !== 0) throw new Error('fichier hors de notre dépôt');
+  if (!v.titre || v.titre.length > 100) throw new Error('titre absent ou trop long');
+  const quand = new Date(v.publication);
+  if (isNaN(quand) || quand.getTime() < Date.now() + 20 * 60000) throw new Error('heure de publication passée ou trop proche');
+  const tete = UrlFetchApp.fetch(v.fichier, { headers: { Range: 'bytes=0-0' }, muteHttpExceptions: true });
+  const total = Number(String(entete_(tete, 'Content-Range')).split('/')[1]);
+  if (tete.getResponseCode() !== 206 || !total) throw new Error('fichier vidéo introuvable');
+  if (v.taille && v.taille !== total) throw new Error('taille du fichier différente de celle approuvée');
+  const debut = UrlFetchApp.fetch('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status', {
+    method: 'post', contentType: 'application/json; charset=UTF-8', muteHttpExceptions: true,
+    headers: { Authorization: 'Bearer ' + ScriptApp.getOAuthToken(), 'X-Upload-Content-Length': String(total), 'X-Upload-Content-Type': 'video/mp4' },
+    payload: JSON.stringify({
+      snippet: { title: v.titre, description: v.description, tags: v.motsCles || [], categoryId: String(v.categorie || 27), defaultLanguage: 'en', defaultAudioLanguage: 'en' },
+      status: { privacyStatus: 'private', publishAt: quand.toISOString(), selfDeclaredMadeForKids: false, containsSyntheticMedia: true }
+    })
+  });
+  const adresse = entete_(debut, 'Location');
+  if (debut.getResponseCode() !== 200 || !adresse) throw new Error('YouTube refuse l’envoi : ' + debut.getContentText().slice(0, 200));
+  for (let a = 0; a < total; a += MORCEAU) {
+    const z = Math.min(a + MORCEAU, total) - 1;
+    const bloc = UrlFetchApp.fetch(v.fichier, { headers: { Range: 'bytes=' + a + '-' + z } }).getContent();
+    if (bloc.length !== z - a + 1) throw new Error('lecture incomplète du fichier');
+    const r = UrlFetchApp.fetch(adresse, { method: 'put', contentType: 'video/mp4', payload: bloc, muteHttpExceptions: true, followRedirects: false, headers: { 'Content-Range': 'bytes ' + a + '-' + z + '/' + total } });
+    const code = r.getResponseCode();
+    if (code === 200 || code === 201) return JSON.parse(r.getContentText()).id;
+    if (code !== 308) throw new Error('envoi interrompu, code ' + code + ' : ' + r.getContentText().slice(0, 200));
+  }
+  throw new Error('YouTube n’a pas confirmé la fin de l’envoi');
+}
+
+// 3. Chaque soir : une ligne pour la chaîne, une ligne par vidéo.
+function statistiques() {
+  const jour = Utilities.formatDate(new Date(), 'Asia/Jerusalem', 'yyyy-MM-dd');
+  const c = lire_('youtube/v3/channels?part=statistics,contentDetails&id=' + CHAINE).items[0], s = c.statistics;
+  const shorts = rapport_({ metrics: 'views,engagedViews', filters: 'creatorContentType==shorts', startDate: recul_(90) })[0] || ['', ''];
+  feuille_('Chaine').appendRow([jour, Number(s.subscriberCount), Number(s.viewCount), Number(s.videoCount), shorts[0], shorts[1]]);
+  const ids = [];
+  let page = '';
+  do {
+    const p = lire_('youtube/v3/playlistItems?part=contentDetails&maxResults=50&playlistId=' + c.contentDetails.relatedPlaylists.uploads + (page ? '&pageToken=' + page : ''), true);
+    (p.items || []).forEach(i => ids.push(i.contentDetails.videoId)); page = p.nextPageToken || '';
+  } while (page);
+  if (!ids.length) return;
+  const an = {};
+  rapport_({ metrics: 'views,averageViewDuration,averageViewPercentage,shares,subscribersGained', dimensions: 'video', sort: '-views', maxResults: 200, startDate: '2026-12-31' }).forEach(l => an[l[0]] = l);
+  const f = feuille_('Statistiques');
+  for (let i = 0; i < ids.length; i += 50) {
+    (lire_('youtube/v3/videos?part=snippet,statistics,status&id=' + ids.slice(i, i + 50).join(',')).items || []).filter(v => v.status.privacyStatus === 'public').forEach(v => {
+      const a = an[v.id] || [], t = v.statistics;
+      f.appendRow([jour, v.id, v.snippet.title, v.snippet.publishedAt, Number(t.viewCount || 0), Number(t.likeCount || 0), Number(t.commentCount || 0), a[4] ?? '', a[2] ?? '', a[3] ?? '', a[5] ?? '']);
+    });
+  }
+}
+
+// Lecture seule des chiffres pour les bilans : aucune donnée personnelle, aucun accès au compte.
+function doGet() {
+  const bloc = n => { const l = feuille_(n).getDataRange().getDisplayValues(); return { colonnes: l[0], lignes: l.slice(1).slice(-400) }; };
+  return ContentService.createTextOutput(JSON.stringify({ videos: bloc('Videos'), chaine: bloc('Chaine'), statistiques: bloc('Statistiques') })).setMimeType(ContentService.MimeType.JSON);
+}
+
+const COLONNES = {
+  Videos: ['id', 'titre', 'publication', 'etat', 'video YouTube', 'envoi'],
+  Chaine: ['date', 'abonnes', 'vues totales', 'videos', 'vues Shorts 90 j', 'vues Shorts engagees 90 j'],
+  Statistiques: ['date', 'video', 'titre', 'publiee', 'vues', 'likes', 'commentaires', 'partages', 'duree moyenne (s)', '% moyen vu', 'abonnes gagnes']
+};
+function feuille_(n) {
+  const c = SpreadsheetApp.getActiveSpreadsheet();
+  let f = c.getSheetByName(n);
+  if (!f) { f = c.insertSheet(n); f.appendRow(COLONNES[n]); f.setFrozenRows(1); }
+  return f;
+}
+function entete_(r, n) { const h = r.getAllHeaders(), k = Object.keys(h).find(x => x.toLowerCase() === n.toLowerCase()); return k ? String(h[k]) : ''; }
+function lire_(chemin, tolerant) {
+  const r = UrlFetchApp.fetch('https://www.googleapis.com/' + chemin, { headers: { Authorization: 'Bearer ' + ScriptApp.getOAuthToken() }, muteHttpExceptions: true });
+  if (r.getResponseCode() !== 200) { if (tolerant) return {}; throw new Error('YouTube répond ' + r.getResponseCode() + ' : ' + r.getContentText().slice(0, 300)); }
+  return JSON.parse(r.getContentText());
+}
+function rapport_(q) {
+  q.ids = 'channel==MINE'; q.endDate = recul_(0);
+  const u = 'https://youtubeanalytics.googleapis.com/v2/reports?' + Object.keys(q).map(k => k + '=' + encodeURIComponent(q[k])).join('&');
+  const r = UrlFetchApp.fetch(u, { headers: { Authorization: 'Bearer ' + ScriptApp.getOAuthToken() }, muteHttpExceptions: true });
+  if (r.getResponseCode() !== 200) { Logger.log('Statistiques détaillées indisponibles : ' + r.getContentText().slice(0, 200)); return []; }
+  return JSON.parse(r.getContentText()).rows || [];
+}
+function recul_(j) { return Utilities.formatDate(new Date(Date.now() - j * 864e5), 'America/Los_Angeles', 'yyyy-MM-dd'); }
