@@ -7,7 +7,7 @@ main() {
   sudo apt-get update -qq; sudo apt-get install -y -qq espeak-ng ffmpeg python3-venv
   python3 -m venv /tmp/venv; . /tmp/venv/bin/activate
   pip install -q "torch==2.6.0" --index-url https://download.pytorch.org/whl/cpu
-  pip install -q "kokoro>=0.9.4" soundfile "faster-whisper==1.1.1" "av<15" scipy numpy pip pip-licenses
+  pip install -q --prefer-binary "kokoro>=0.9.4" soundfile faster-whisper "av==14.4.0" scipy numpy pip pip-licenses
   read -r S SPEEDS < voice/job.txt
   V=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['voice'])" "voice/$S")
   for R in $SPEEDS; do
