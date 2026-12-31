@@ -1,2 +1,2 @@
-sample.json 1.0 0.9
-# run 5
+script.json 1.0
+# full narration, run 1

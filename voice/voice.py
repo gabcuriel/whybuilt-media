@@ -15,8 +15,8 @@ def kokoro(lines,voice,speed):
     from kokoro import KPipeline   # Apache-2.0
     pipe=KPipeline(lang_code=voice[0]);out=[np.zeros(int(.25*SR))]
     for l in lines:                # one line at a time: very short inputs sound weak
-        a=np.concatenate([np.asarray(r.audio) for r in pipe(l,voice=voice,speed=speed)])
-        wavfile.write("_k.wav",24000,(np.clip(a,-1,1)*32767).astype(np.int16));out+=[load("_k.wav"),np.zeros(int(.22*SR))];os.remove("_k.wav")
+        a=np.concatenate([np.asarray(r.audio) for r in pipe(l,voice=voice,speed=speed)]);e=np.flatnonzero(np.abs(a)>np.abs(a).max()*.02);a=a[max(0,e[0]-600):e[-1]+3600]
+        wavfile.write("_k.wav",24000,(np.clip(a,-1,1)*32767).astype(np.int16));out+=[load("_k.wav"),np.zeros(int(.4*SR))];os.remove("_k.wav")
     return np.concatenate(out)
 norm=lambda w:re.sub(r"[^a-z0-9]","",w.lower())
 NUM={"0":"zero","1":"one","2":"two","3":"three","4":"four","5":"five","6":"six","7":"seven","8":"eight","9":"nine","10":"ten"}
