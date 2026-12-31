@@ -1,0 +1,92 @@
+{
+ "id": "01_Panama_Canal",
+ "voice": "am_michael",
+ "lines": [
+  "This ship weighs more than five Eiffel Towers. Watch it climb eighty five feet, with zero pumps.",
+  "This is the Panama Canal. Two oceans, with high land in between. The French tried to dig straight through. They failed.",
+  "So engineers flipped the idea. They dammed a river, and made a giant lake, eighty five feet up. Now, ships just need stairs.",
+  "Step one. The ship enters a concrete box. Then steel gates close behind it.",
+  "Step two. Valves open. Water from higher up flows down, through tunnels under the floor. Gravity does all the work.",
+  "The water rises. And so does the ship.",
+  "Step three. When the levels match, the front gates open. The ship moves to the next box. Three boxes, eighty five feet.",
+  "But what stops the water from smashing the gates open? Their shape. They close in a V, pointing at the high water. The harder it pushes, the tighter they seal.",
+  "On the other side, it all runs backwards. The water drops, and the ship goes down.",
+  "The catch? One crossing uses about fifty million gallons of fresh water. When the rain stops, fewer ships can pass.",
+  "Because the real engine of this canal, is the rain."
+ ],
+ "display": {
+  "eighty five": "85",
+  "fifty": "50"
+ },
+ "highlight": [
+  "five",
+  "eiffel",
+  "towers",
+  "climb",
+  "85",
+  "feet",
+  "zero",
+  "pumps",
+  "panama",
+  "canal",
+  "oceans",
+  "high",
+  "dig",
+  "failed",
+  "flipped",
+  "dammed",
+  "lake",
+  "stairs",
+  "steel",
+  "gates",
+  "concrete",
+  "valves",
+  "water",
+  "down",
+  "tunnels",
+  "gravity",
+  "rises",
+  "drops",
+  "ship",
+  "match",
+  "open",
+  "three",
+  "smashing",
+  "shape",
+  "v",
+  "harder",
+  "tighter",
+  "backwards",
+  "catch",
+  "50",
+  "million",
+  "fresh",
+  "rain",
+  "stops",
+  "fewer",
+  "engine"
+ ],
+ "sfx": [
+  {
+   "line": 4,
+   "at": "Valves",
+   "type": "water",
+   "dur": 9
+  },
+  {
+   "line": 3,
+   "at": "close",
+   "type": "thud"
+  },
+  {
+   "line": 10,
+   "at": "Because",
+   "type": "rain",
+   "dur": 4
+  }
+ ],
+ "facts": [
+  "Lift 85 ft, no pumps, 52 million gallons per transit: pancanal.com, asme.org",
+  "Eiffel Tower about 10,100 t; loaded Panamax ship above 60,000 t"
+ ]
+}
