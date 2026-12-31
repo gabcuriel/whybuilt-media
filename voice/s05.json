@@ -1,0 +1,53 @@
+{
+ "id": "05_Lightning",
+ "voice": "am_michael",
+ "lines": [
+  "Lightning is hotter than the surface of the Sun. Five times hotter. And it is barely wider than your thumb.",
+  "It starts inside a storm cloud. Ice crystals and hail crash into each other, again and again, until the cloud becomes a giant battery.",
+  "Negative charge builds up at the bottom. Until the air cannot hold it back.",
+  "Then, an almost invisible channel races down, in jagged steps, at two hundred thousand miles an hour.",
+  "And the ground reaches up. Sparks climb from trees, towers, even people.",
+  "The two meet. The circuit closes.",
+  "And the flash you see? It travels up. From the ground, to the cloud.",
+  "In a few millionths of a second, the air heats to fifty thousand degrees Fahrenheit.",
+  "It expands so violently, that it explodes outward. And that explosion, is thunder.",
+  "So here is a trick that could save you. When you see the flash, start counting. Every five seconds, is about one mile.",
+  "But if you can hear the thunder at all, you are already close enough to be struck.",
+  "So the next time the sky flashes, remember what you just saw. A thread of air, hotter than the Sun."
+ ],
+ "display": {
+  "two hundred thousand": "200,000",
+  "fifty thousand": "50,000"
+ },
+ "highlight": [],
+ "sfx": [
+  {
+   "line": 1,
+   "at": "storm",
+   "type": "wind",
+   "dur": 6
+  },
+  {
+   "line": 5,
+   "at": "closes",
+   "type": "thud"
+  },
+  {
+   "line": 8,
+   "at": "explodes",
+   "type": "thud"
+  },
+  {
+   "line": 9,
+   "at": "counting",
+   "type": "rain",
+   "dur": 6
+  }
+ ],
+ "facts": [
+  "50,000 F, five times the Sun's surface: weather.gov/safety/lightning-temperature",
+  "Return stroke moves upward; leader 200,000 mph: weather.gov/safety/lightning-science-negative-charged-flash",
+  "Channel one to two inches wide, heated in a few millionths of a second: nssl.noaa.gov/education/svrwx101/lightning/faq",
+  "5 seconds per mile, thunder means striking distance: weather.gov/safety/lightning-science-thunder"
+ ]
+}

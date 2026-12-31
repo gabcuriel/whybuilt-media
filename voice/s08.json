@@ -1,0 +1,43 @@
+{
+ "id": "08_Pyramids",
+ "voice": "am_michael",
+ "lines": [
+  "The pyramid builders may have used one wet trick. And it could cut the work in half.",
+  "The Great Pyramid holds about two point three million blocks. Many weigh more than two tons. No trucks. No cranes.",
+  "They were dragged on wooden sleds. But sand fights back.",
+  "Dry sand piles up in front of the sled, like snow in front of a plow. The harder you pull, the deeper it digs.",
+  "But an ancient tomb painting shows something odd. One hundred seventy two men, pulling a giant statue. And one man at the front, pouring water.",
+  "For years, many thought it was just a ritual.",
+  "Then in twenty fourteen, physicists tested it, with a small sled, and a tray of sand.",
+  "With the right amount of water, the sled needed only half the force.",
+  "Why? Tiny drops of water build bridges between the grains. They lock the sand together, like a sandcastle.",
+  "The ground turns firm. Nothing piles up. And the sled slides.",
+  "Too much water, and it stops working. The secret, is just enough.",
+  "So maybe the pyramids did not need magic, or aliens. Maybe, they needed a bucket."
+ ],
+ "display": {
+  "two point three": "2.3",
+  "one hundred seventy two": "172",
+  "twenty fourteen": "2014"
+ },
+ "highlight": [],
+ "sfx": [
+  {
+   "line": 4,
+   "at": "pouring",
+   "type": "water",
+   "dur": 2.5
+  },
+  {
+   "line": 10,
+   "at": "Too",
+   "type": "water",
+   "dur": 2.5
+  }
+ ],
+ "facts": [
+  "Half the pulling force, capillary bridges, tomb of Djehutihotep: iop.uva.nl (University of Amsterdam, Physical Review Letters 2014)",
+  "172 men, water seen as ritual, too wet does not work either: archaeology.org/news/2081-140502-egypt-pyramid-sand",
+  "About 2.3 million blocks, 2.5 to 15 tons on average: nationalgeographic.com/history/article/giza-pyramids"
+ ]
+}

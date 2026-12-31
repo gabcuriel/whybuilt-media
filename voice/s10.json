@@ -1,0 +1,35 @@
+{
+ "id": "10_Train_Wheels",
+ "voice": "am_michael",
+ "lines": [
+  "Train wheels are not flat. They are secretly shaped like cones.",
+  "And that tiny detail helps keep a ten thousand ton train on its tracks.",
+  "Here is the problem. On a curve, the outer rail is longer than the inner rail.",
+  "In a car, each wheel can turn at its own speed. But train wheels are locked together, on one solid axle.",
+  "So on every curve, one wheel should slip, scrape, and scream.",
+  "Unless the wheels are cones. Wide on the inside, narrow on the outside.",
+  "In a curve, the wheels drift outward. The outer wheel now rolls on its wide part. The inner wheel, on its narrow part.",
+  "Same axle. Same spin. But one side travels further. And the train steers itself.",
+  "On a straight track, it works too. Drift to the left, and the cones guide you back to the middle.",
+  "Those metal rims on the inside? They are mostly a safety backup.",
+  "And every wheel touches the rail, on a spot about the size of a dime.",
+  "So the next time you ride a train, remember. Nobody is holding a steering wheel. The wheels already know the way."
+ ],
+ "display": {
+  "ten thousand": "10,000"
+ },
+ "highlight": [],
+ "sfx": [
+  {
+   "line": 1,
+   "at": "train",
+   "type": "wind",
+   "dur": 3
+  }
+ ],
+ "facts": [
+  "Conical wheels, solid axle, self-centering, flange: practical.engineering/blog/2023/10/3/why-are-rails-shaped-like-that",
+  "Outer wheel on the larger part of the cone: scientificamerican.com/article/train-wheel-science",
+  "Contact patch about the size of a dime: railwayage.com, Timeout for Tech"
+ ]
+}

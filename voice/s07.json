@@ -1,0 +1,39 @@
+{
+ "id": "07_Elevator",
+ "voice": "am_michael",
+ "lines": [
+  "He had the elevator rope cut. While he was standing on it.",
+  "New York, eighteen fifty four. Elisha Otis rides a platform, high above the crowd.",
+  "Back then, elevators were death traps. If the rope snapped, everything fell. So buildings stayed low, and almost nobody wanted the top floor.",
+  "But Otis had a secret. A simple wagon spring.",
+  "The rope pulls on the spring, and keeps it bent. As long as the rope holds, the elevator moves freely.",
+  "But if the rope breaks, the spring snaps open. Its ends shoot into metal teeth, along the rails.",
+  "So, an axe swings. The rope is cut. The crowd gasps. The platform drops, a few inches. And stops.",
+  "All safe, gentlemen, he said. All safe.",
+  "Three years later, a store in New York opened the first passenger elevator.",
+  "And suddenly, the top floor was not the worst place to live. It was the best.",
+  "Cities stopped growing sideways. And started growing up.",
+  "So every skyscraper you see today, owes something to one man, and one rope he was not afraid to cut."
+ ],
+ "display": {
+  "eighteen fifty four": "1854"
+ },
+ "highlight": [],
+ "sfx": [
+  {
+   "line": 6,
+   "at": "cut",
+   "type": "thud"
+  },
+  {
+   "line": 6,
+   "at": "stops",
+   "type": "thud"
+  }
+ ],
+ "facts": [
+  "1854 demonstration, a few inches, 'All safe', first passenger elevator 1857: otis.com/en/uk/our-company/history",
+  "Wagon spring and ratchet bars: asme.org/topics-resources/content/elisha-graves-otis",
+  "1854 mechanism: scientificamerican.com, Hold the Elevator"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "09_QR_Code",
+ "voice": "am_michael",
+ "lines": [
+  "Tear this code. It still works. And your phone barely notices.",
+  "The QR code was born in Japan, in nineteen ninety four, to track car parts.",
+  "Its inventor took inspiration from a board game, called Go. Black and white stones, on a grid.",
+  "First, look at the three big squares in the corners. They tell your phone where the code is, and which way is up.",
+  "The rest is data. Every tiny square, is a one, or a zero.",
+  "But factories are dirty. Oil, dust, scratches. So the code carries a kind of backup. Not a copy. Something smarter.",
+  "Imagine I write three, and five, and their total, eight. Now erase the five. You can still find it.",
+  "A QR code does the same, with far more powerful math. At its strongest, it can rebuild about thirty percent of its data.",
+  "That is why some codes have a logo right in the middle. It covers real data. Your phone simply repairs the hole.",
+  "But there is a weak spot. Cover those corner squares, and your phone gets lost.",
+  "The same family of math, protects DVDs, and messages from deep space.",
+  "So a torn code is not broken. It is doing exactly what it was built to do."
+ ],
+ "display": {
+  "nineteen ninety four": "1994",
+  "thirty percent": "30%"
+ },
+ "highlight": [],
+ "sfx": [
+  {
+   "line": 0,
+   "at": "Tear",
+   "type": "thud"
+  }
+ ],
+ "facts": [
+  "1994, Denso, car parts, inspired by Go: spectrum.ieee.org/how-a-board-game-and-skyscrapers-inspired-the-development-of-the-qr-code",
+  "Up to about 30 % of codewords, not any 30 % of the square; three finder patterns: maketecheasier.com/how-qr-codes-survive-damage",
+  "Reed-Solomon codes, DVDs and space probes: nasa.gov, Voyager telecommunications"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "11_Internet_Cables",
+ "voice": "am_michael",
+ "lines": [
+  "The internet is not in the clouds. It is at the bottom of the ocean.",
+  "About ninety nine percent of international data, travels through cables on the sea floor. Not satellites.",
+  "There are more than five hundred of them. Together, about a million miles long.",
+  "And most are about as thick as a garden hose.",
+  "Look inside. Plastic, steel, copper. And in the very center, glass fibers, as thin as a human hair.",
+  "Your message becomes flashes of light. They race through the glass, and cross an ocean, in less than a tenth of a second.",
+  "But light fades. So roughly every fifty miles, a machine on the sea floor makes it bright again.",
+  "To lay a cable, a ship sails for weeks, unrolling it behind, mile after mile.",
+  "And yes, they break. Up to two hundred times a year. Mostly not sharks. Fishing boats, and anchors.",
+  "Then a repair ship lowers a hook, pulls the cable up from the deep, and joins the glass back together.",
+  "So this video may have crossed an ocean floor, just to reach you.",
+  "And right now, in the dark, under miles of water, those cables are full of light."
+ ],
+ "display": {
+  "ninety nine percent": "99%",
+  "five hundred": "500",
+  "two hundred": "200"
+ },
+ "highlight": [],
+ "sfx": [
+  {
+   "line": 0,
+   "at": "bottom",
+   "type": "water",
+   "dur": 4
+  },
+  {
+   "line": 7,
+   "at": "ship",
+   "type": "water",
+   "dur": 4
+  }
+ ],
+ "facts": [
+  "About 99 % of international traffic, over 500 cables, garden hose, 1.7 million km: news.un.org/en/story/2026/02/1166867 and itu.int",
+  "150 to 200 incidents a year, over 80 % fishing and anchoring: itu.int/hub, news.un.org",
+  "Repeaters about every 50 to 80 km, hair-thin fibres: hackaday.com/2024/07/30/undersea-cable-repair, maketecheasier.com/how-undersea-fibre-carries-internet"
+ ]
+}

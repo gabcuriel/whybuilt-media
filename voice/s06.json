@@ -1,0 +1,45 @@
+{
+ "id": "06_Plane_Windows",
+ "voice": "am_michael",
+ "lines": [
+  "Square windows once tore airplanes apart. In mid air.",
+  "In nineteen fifty two, the Comet became the first jet airliner in service. Fast, smooth, and high above the weather.",
+  "Then, the jets began to break apart in flight. In nineteen fifty four, two were lost in three months.",
+  "Nobody knew why. So engineers did something strange. They put a whole plane inside a giant water tank.",
+  "They pumped up the cabin, and let it down. Again and again, to copy flight after flight.",
+  "After about eighteen hundred flights in the tank, the metal ripped open. And the tear began, at a corner.",
+  "Here is why. High up, the air outside is thin. So the cabin pushes out, like a balloon. Every flight, the metal stretches, and relaxes.",
+  "Around a smooth curve, that force flows evenly. But at a sharp corner, it piles up.",
+  "Tiny cracks start there. And with every flight, they grow.",
+  "The fix? No more corners. Windows became round, or oval, so the force can flow around them.",
+  "So that rounded window next to your seat, is not a style choice. It is a lesson, written in metal.",
+  "And that tiny hole at the bottom of it? That, is another story."
+ ],
+ "display": {
+  "nineteen fifty two": "1952"
+ },
+ "highlight": [],
+ "sfx": [
+  {
+   "line": 1,
+   "at": "Fast",
+   "type": "wind",
+   "dur": 3
+  },
+  {
+   "line": 4,
+   "at": "pumped",
+   "type": "water",
+   "dur": 5
+  },
+  {
+   "line": 5,
+   "at": "ripped",
+   "type": "thud"
+  }
+ ],
+ "facts": [
+  "Accidents of 10 January and 8 April 1954, square window corners, water tank test, failure after 1,830 tank flights at a window corner, later oval windows: faa.gov/lessonslearned/transportairplane/accidents/G-ALYV",
+  "First jet airliner in service, 1952: faa.gov (same page), baesystems.com heritage"
+ ]
+}
