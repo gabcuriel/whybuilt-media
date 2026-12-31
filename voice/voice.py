@@ -25,9 +25,11 @@ def spoken(w):
     if w in NUM:return [NUM[w]]
     if re.fullmatch(r"[2-9]\d",w):return [t[w[0]]]+([NUM[w[1]]] if w[1]!="0" else [])
     return [w] if w else []
+def pcm16k(p):                     # decoded by ffmpeg, so Whisper does not depend on the version of the av package
+    return np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",p,"-ac","1","-ar","16000","-f","f32le","-"],capture_output=True,check=True).stdout,np.float32).copy()
 def whisper_words(wav,model):
     from faster_whisper import WhisperModel
-    seg,_=WhisperModel(model,device="cpu",compute_type="int8").transcribe(wav,language="en",word_timestamps=True)
+    seg,_=WhisperModel(model,device="cpu",compute_type="int8").transcribe(pcm16k(wav),language="en",word_timestamps=True)
     o=[]
     for s in seg:
         for w in s.words:

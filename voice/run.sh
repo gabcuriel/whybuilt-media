@@ -7,7 +7,7 @@ main() {
   sudo apt-get update -qq; sudo apt-get install -y -qq espeak-ng ffmpeg python3-venv
   python3 -m venv /tmp/venv; . /tmp/venv/bin/activate
   pip install -q "torch==2.6.0" --index-url https://download.pytorch.org/whl/cpu
-  pip install -q --prefer-binary "kokoro>=0.9.4" soundfile faster-whisper "av==14.4.0" scipy numpy pip pip-licenses
+  pip install -q --prefer-binary "kokoro>=0.9.4" soundfile faster-whisper scipy numpy pip pip-licenses
   read -r S SPEEDS < voice/job.txt
   V=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['voice'])" "voice/$S")
   for R in $SPEEDS; do
@@ -15,13 +15,15 @@ main() {
     python voice/mix.py "voice/$S" "out/$R"
   done
   python - <<'P'
-import json,glob,os
+import json,glob,os,sys
+sys.path.insert(0,'voice')
+from voice import pcm16k
 from faster_whisper import WhisperModel
 m=WhisperModel("small.en",device="cpu",compute_type="int8")
 for d in glob.glob("out/*/"):
     r={}
     for f in("voice","mix"):
-        s,_=m.transcribe(f"{d}{f}.wav",language="en",word_timestamps=True);s=list(s)
+        s,_=m.transcribe(pcm16k(f"{d}{f}.wav"),language="en",word_timestamps=True);s=list(s)
         r[f]=" ".join(x.text.strip() for x in s);r[f+"_words"]=[(w.word.strip(),round(w.probability,2)) for x in s for w in x.words]
     json.dump(r,open(d+"heard.json","w"),indent=1);os.remove(d+"mix.wav")
 P
