@@ -76,6 +76,25 @@ def align_pauses(sents,x):
         ws=s.split();w=np.array([len(norm(z))+1.2+(2.2 if z.endswith(",") else 0) for z in ws]);c=np.concatenate([[0],np.cumsum(w)])/w.sum()
         T+=[((p+(q-p)*c[i])/100,(p+(q-p)*c[i+1])/100) for i in range(len(ws))]
     return T
+def snap(T,words,x):              # Whisper is loose around pauses: move phrase starts/ends to where the sound really starts/stops
+    n=int(.01*SR);e=np.sqrt(np.convolve(x**2,np.ones(n)/n,'same')[::n]);on=e>e.max()*.03;g=[];i=0
+    while i<len(on):
+        if not on[i]:
+            j=i
+            while j<len(on) and not on[j]:j+=1
+            if j-i>=9 or i==0:g.append((i/100,j/100))
+            i=j
+        else:i+=1
+    T=[list(t) for t in T];last=0
+    for i in range(len(T)):
+        if i and words[i-1][-1] not in ".,?!":continue
+        c=[q for q in g if q[1]>=last and abs(q[1]-T[i][0])<.7 and (i+1>=len(T) or q[1]<T[i+1][1])]
+        if not c:continue
+        a,b=min(c,key=lambda q:abs(q[1]-T[i][0])-min(q[1]-q[0],.6)*.5)
+        if i:T[i-1][1]=max(a,T[i-1][0]+.05)
+        T[i][0]=b;T[i][1]=max(T[i][1],b+.08);last=b
+    for i in range(1,len(T)):T[i][0]=max(T[i][0],T[i-1][0]+.04);T[i-1][1]=min(max(T[i-1][1],T[i-1][0]+.04),T[i][0]) if T[i-1][1]>T[i][0] else T[i-1][1];T[i][1]=max(T[i][1],T[i][0]+.04)
+    return T
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("script");p.add_argument("work");p.add_argument("--kokoro");p.add_argument("--audio",nargs="+");p.add_argument("--speed",type=float,default=.95);p.add_argument("--whisper",default="small.en");o=p.parse_args()
     J=json.load(open(o.script));os.makedirs(o.work,exist_ok=True)
@@ -88,6 +107,7 @@ if __name__=="__main__":
         T,ok,miss=align_whisper(words,whisper_words(wav,o.whisper));info=dict(method="whisper",words_heard=round(ok,3),not_heard=miss)
     except ImportError:
         T=align_pauses(sents,x);info=dict(method="pauses",words_heard=None,not_heard=None)
+    T=snap(T,words,x)
     D={k.split()[0]:(k.split(),v) for k,v in J.get("display",{}).items()}
     i=0;L=[]
     for l in S:
