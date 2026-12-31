@@ -1,0 +1,18 @@
+# Narration with Kokoro (Apache-2.0), checked with Whisper (MIT).
+# Free: standard runner on a public repository. Results go to the branch "voice-out".
+name: voice
+on:
+  push:
+    branches: [main]
+    paths: ["voice/job.txt"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: voice
+jobs:
+  voice:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash voice/run.sh

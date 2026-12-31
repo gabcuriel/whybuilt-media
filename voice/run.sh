@@ -1,6 +1,5 @@
 #!/usr/bin/env bash
-# Narration of voice/script.json with Kokoro (Apache-2.0), then a check with Whisper (MIT).
-# Runs on a free standard runner. Results go to the branch "voice-out", not to the website.
+# voice/job.txt: first word = script file in voice/, then one or more speeds.
 set -uo pipefail
 mkdir -p out
 main() {
@@ -8,24 +7,33 @@ main() {
   sudo apt-get update -qq; sudo apt-get install -y -qq espeak-ng ffmpeg python3-venv
   python3 -m venv /tmp/venv; . /tmp/venv/bin/activate
   pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-  pip install -q "kokoro>=0.9.4" soundfile faster-whisper scipy numpy pip
-  V=$(python -c "import json;print(json.load(open('voice/script.json'))['voice'])")
-  python voice/voice.py voice/script.json out --kokoro "$V" --speed 1.0
-  python voice/mix.py voice/script.json out
+  pip install -q "kokoro>=0.9.4" soundfile faster-whisper scipy numpy pip pip-licenses
+  read -r S SPEEDS < voice/job.txt
+  V=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['voice'])" "voice/$S")
+  for R in $SPEEDS; do
+    python voice/voice.py "voice/$S" "out/$R" --kokoro "$V" --speed "$R"
+    python voice/mix.py "voice/$S" "out/$R"
+  done
   python - <<'P'
-import json
+import json,glob,os
 from faster_whisper import WhisperModel
-m=WhisperModel("small.en",device="cpu",compute_type="int8");r={}
-for f in("voice","mix"):
-    s,_=m.transcribe(f"out/{f}.wav",language="en");r[f]=" ".join(x.text.strip() for x in s)
-json.dump(r,open("out/heard.json","w"),indent=1)
+m=WhisperModel("small.en",device="cpu",compute_type="int8")
+for d in glob.glob("out/*/"):
+    r={}
+    for f in("voice","mix"):
+        s,_=m.transcribe(f"{d}{f}.wav",language="en",word_timestamps=True);s=list(s)
+        r[f]=" ".join(x.text.strip() for x in s);r[f+"_words"]=[(w.word.strip(),round(w.probability,2)) for x in s for w in x.words]
+    json.dump(r,open(d+"heard.json","w"),indent=1);os.remove(d+"mix.wav")
 P
+  pip-licenses --packages kokoro misak faster-whisper ctranslate2 torch soundfile numpy scipy --format=markdown > out/licences.txt
+  for M in hexgrad/Kokoro-82M Systran/faster-whisper-small.en; do
+    curl -s "https://huggingface.co/api/models/$M" | python -c "import json,sys;d=json.load(sys.stdin);print('$M',(d.get('cardData') or {}).get('license'),d.get('sha'))" >> out/licences.txt
+  done
 }
 ( main ) > out/log.txt 2>&1; code=$?
-tail -n 30 out/log.txt; rm -f out/mix.wav
+tail -n 30 out/log.txt
 cp -r out /tmp/out
 git config user.name whybuilt-bot; git config user.email actions@users.noreply.github.com
-git checkout -q --orphan voice-out; git rm -rfq .; rm -rf out; cp /tmp/out/* .
-git add *.txt *.wav *.json 2>/dev/null || git add log.txt
-git commit -qm "Narration"; git push -qf origin voice-out
+git checkout -q --orphan voice-out; git rm -rfq .; rm -rf out; cp -r /tmp/out/* .
+git add -A; git commit -qm "Narration"; git push -qf origin voice-out
 exit $code
