@@ -1,0 +1,28 @@
+{
+ "id": "04_Space_Station_Gravity",
+ "voice": "am_michael",
+ "lines": [
+  "Astronauts are not floating. They are falling. At seventeen thousand five hundred miles an hour.",
+  "Most people think there is no gravity on the space station. But up there, gravity is still about ninety percent as strong as on the ground.",
+  "Imagine a tower, two hundred fifty miles high. Stand on top of it, and you would not float. You would weigh almost the same.",
+  "So why do astronauts float? Picture a cannon, on a very tall mountain.",
+  "Fire it, and the ball curves down, and hits the ground. Fire it faster, and it lands further away.",
+  "Now, fire it so fast, that the Earth curves away, just as quickly as the ball falls.",
+  "It keeps falling. But it never lands. That, is an orbit.",
+  "The space station is that cannonball. And the astronauts inside are falling with it.",
+  "Same speed. Same path. So nothing pushes back on their feet.",
+  "You have felt it too. For a split second, at the top of a roller coaster.",
+  "Astronauts live inside that split second. For months.",
+  "And if the station ever stopped moving sideways? It would fall straight down. Because gravity, never left."
+ ],
+ "display": {
+  "seventeen thousand five hundred": "17,500",
+  "ninety percent": "90%",
+  "two hundred fifty": "250"
+ },
+ "highlight": [],
+ "sfx": [],
+ "facts": [
+  "About 90 % of surface gravity, 200-250 miles, 17,500 mph, free fall: nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-2"
+ ]
+}

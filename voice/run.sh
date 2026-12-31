@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# voice/job.txt: first word = script file in voice/, then one or more speeds.
+# voice/job.txt: one line per script: script file in voice/, then the speed. Several scripts share one run.
 set -uo pipefail
 mkdir -p out
 main() {
@@ -8,12 +8,13 @@ main() {
   python3 -m venv /tmp/venv; . /tmp/venv/bin/activate
   pip install -q "torch==2.6.0" --index-url https://download.pytorch.org/whl/cpu
   pip install -q --prefer-binary "kokoro>=0.9.4" soundfile faster-whisper scipy numpy pip pip-licenses
-  read -r S SPEEDS < voice/job.txt
-  V=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['voice'])" "voice/$S")
-  for R in $SPEEDS; do
-    python voice/voice.py "voice/$S" "out/$R" --kokoro "$V" --speed "$R"
-    python voice/mix.py "voice/$S" "out/$R"
-  done
+  while read -r S R; do
+    case "$S" in ""|\#*) continue;; esac
+    O="out/${S%.json}"
+    V=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['voice'])" "voice/$S")
+    python voice/voice.py "voice/$S" "$O" --kokoro "$V" --speed "$R" </dev/null
+    python voice/mix.py "voice/$S" "$O" </dev/null
+  done < voice/job.txt
   python - <<'P'
 import json,glob,os,sys
 sys.path.insert(0,'voice')

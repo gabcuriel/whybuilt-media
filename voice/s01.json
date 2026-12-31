@@ -1,0 +1,55 @@
+{
+ "id": "02_Moving_Rocks",
+ "voice": "am_michael",
+ "lines": [
+  "These rocks move across the desert. Alone. Some weigh up to seven hundred pounds.",
+  "Behind them, trails up to fifteen hundred feet long. No footprints. No tire tracks.",
+  "This is Racetrack Playa, in Death Valley. For decades, nobody ever saw a rock move.",
+  "People blamed magnets, hurricane winds, even aliens.",
+  "So scientists hid GPS trackers inside fifteen rocks. Then, they waited. For two years.",
+  "One winter, they got lucky. Rain had turned the desert into a lake, just a few inches deep.",
+  "At night, the water froze. But the ice was thin. As thin as a window.",
+  "Then the sun came up. The ice cracked, into huge floating sheets.",
+  "And a light breeze, about ten miles an hour, began to push.",
+  "The ice leaned on the rocks. And the rocks started to slide, through soft, slippery mud.",
+  "Slowly. At most, about fifteen feet a minute. You could stand right there, and miss it.",
+  "On one single day, more than sixty rocks moved.",
+  "Then the water dried up. The ice was gone. Only the trails were left.",
+  "So the rocks were never alone. They were pushed, by ice as thin as glass. And the desert, erased the evidence."
+ ],
+ "display": {
+  "seven hundred": "700",
+  "fifteen hundred": "1,500"
+ },
+ "highlight": [],
+ "sfx": [
+  {
+   "line": 3,
+   "at": "hurricane",
+   "type": "wind",
+   "dur": 3
+  },
+  {
+   "line": 5,
+   "at": "Rain",
+   "type": "rain",
+   "dur": 4
+  },
+  {
+   "line": 7,
+   "at": "cracked",
+   "type": "thud"
+  },
+  {
+   "line": 8,
+   "at": "light",
+   "type": "wind",
+   "dur": 5
+  }
+ ],
+ "facts": [
+  "Ice 3-6 mm, wind 4-5 m/s, 2-5 m/min, more than 60 rocks on 20 Dec 2013, 15 GPS rocks: PLOS ONE 2014, pmc.ncbi.nlm.nih.gov/articles/PMC4146553",
+  "Up to 700 lb: nps.gov/articles/deva-moving-rocks.htm",
+  "Trails as long as 1,500 ft: nps.gov/deva/planyourvisit/the-racetrack.htm"
+ ]
+}

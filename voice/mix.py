@@ -37,5 +37,8 @@ for s in J.get("sfx",[]):
     if s["type"]=="rain":nz(t,d,1500,9000,.18,fade)
     if s["type"]=="wind":nz(t,d,120,900,.3,fade)
 env=np.convolve(np.abs(voice)[::480],np.ones(25)/25,'same');duck=1-.62*np.clip(np.interp(np.arange(N),np.arange(len(env))*480,env)*6,0,1)
-mix=voice+(m*.32+sf*.34)*duck;mix[-12000:]*=np.linspace(1,0,12000);mix/=np.abs(mix).max()*1.05
+bed=(m*.32+sf*.34)*duck;sp=np.interp(np.arange(N),np.arange(len(env))*480,env)>env.max()*.12
+r=lambda q:20*np.log10(np.sqrt((q[sp]**2).mean())+1e-9);gap=r(voice)-r(bed)
+if gap<18:bed*=10**((gap-18)/20)       # while the voice speaks, music and effects stay at least 18 dB below it
+print("voice above music while speaking: %.1f dB"%max(gap,18));mix=voice+bed;mix[-12000:]*=np.linspace(1,0,12000);mix/=np.abs(mix).max()*1.05
 wavfile.write(f"{W}/mix.wav",SR,(mix*32767).astype(np.int16))

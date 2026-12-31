@@ -1,2 +1,4 @@
-script.json 1.0
-# full narration, run 1
+s01.json 1.0
+s02.json 1.0
+s03.json 1.0
+# rocks, taipei, gravity, run 1

@@ -1,0 +1,46 @@
+{
+ "id": "03_Taipei_101",
+ "voice": "am_michael",
+ "lines": [
+  "This skyscraper hides a giant golden ball. It weighs six hundred sixty tons.",
+  "This is Taipei One Oh One, in Taiwan. Right in the path of typhoons, and earthquakes.",
+  "Here is the problem. Every tall building bends in the wind. And once it starts to sway, the movement can build up.",
+  "Think of a child on a swing. Small pushes, at the right moment, and it goes higher, and higher.",
+  "So engineers hung a pendulum near the top of the tower. A steel ball, eighteen feet wide, as tall as a house.",
+  "When the wind pushes the tower one way, the heavy ball lags behind.",
+  "So it pulls the tower back. The building goes right, the ball pulls left.",
+  "And the energy? Giant pistons around the ball soak it up, like the shock absorbers in a car.",
+  "The result? Up to forty percent less movement.",
+  "In twenty fifteen, Typhoon Soudelor hit the city. Gusts passed one hundred forty miles an hour.",
+  "The ball swung more than three feet. And the tower? It stood.",
+  "So the next time you stand in a skyscraper, and feel nothing at all, something enormous may be moving, right above your head."
+ ],
+ "display": {
+  "six hundred sixty": "660",
+  "one oh one": "101",
+  "eighteen": "18",
+  "forty percent": "40%",
+  "twenty fifteen": "2015",
+  "one hundred forty": "140"
+ },
+ "highlight": [],
+ "sfx": [
+  {
+   "line": 2,
+   "at": "wind",
+   "type": "wind",
+   "dur": 5
+  },
+  {
+   "line": 9,
+   "at": "Typhoon",
+   "type": "rain",
+   "dur": 7
+  }
+ ],
+ "facts": [
+  "660 tonnes, floors 87-92, lags behind the building, one metre during Soudelor: guinnessworldrecords.com/world-records/774616-largest-tuned-mass-damper",
+  "18 ft wide, 100 to 145 mph winds: archdaily.com (tag typhoon)",
+  "Up to 40 % less movement: A+H Tuned Mass Dampers, via ca.news.yahoo.com"
+ ]
+}
