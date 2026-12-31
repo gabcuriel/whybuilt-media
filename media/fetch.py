@@ -6,11 +6,11 @@ API="https://commons.wikimedia.org/w/api.php?"
 def get(u):
     return urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":UA}),timeout=120)
 def api(**k):
-    for i in range(4):
+    for i in range(7):
         d=json.load(get(API+urllib.parse.urlencode(dict(k,action="query",format="json",formatversion=2))))
         if "error" not in d:return d
-        time.sleep(8)
-    raise SystemExit(d)
+        time.sleep(10+10*i)
+    print('API busy',k.get('srsearch'));return {'query':{'search':[],'pages':[]}}
 strip=lambda s:re.sub(r"\s+"," ",re.sub("<[^>]+>","",s or "")).strip()
 def info(title):
     p=api(titles=title,prop="imageinfo",iiprop="url|size|extmetadata|mime")["query"]["pages"][0]
