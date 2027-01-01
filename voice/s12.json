@@ -1,0 +1,30 @@
+{
+ "id": "12_Sleeping_Brain",
+ "voice": "am_michael",
+ "lines": [
+  "In deep sleep, a wave of fluid rolls into your brain. Every twenty seconds.",
+  "You feel nothing. But your brain never switches off. It has a night shift.",
+  "First, you drift off. Your breathing slows. Your muscles relax.",
+  "Then, your brain waves change. From fast and messy, to slow and huge.",
+  "Great crowds of brain cells go quiet together. Then they fire together. Again, and again.",
+  "And seconds later, something strange happens. Blood flows out. And clear fluid rushes in.",
+  "Scientists first saw these waves in twenty nineteen. They may help rinse away the day's waste. That part, is still being studied.",
+  "Meanwhile, your brain is filing memories. What you learned today, can get stronger tonight.",
+  "Then, about ninety minutes in, everything flips. Your eyes dart around. And your brain looks almost awake.",
+  "You are dreaming. But your arms and legs are switched off, so you do not act it out.",
+  "Then the cycle starts again. Four to six times, every night.",
+  "So sleep is not your brain turning off. It is the night shift, getting to work."
+ ],
+ "display": {
+  "ninety": "90",
+  "twenty nineteen": "2019"
+ },
+ "highlight": [],
+ "sfx": [],
+ "facts": [
+  "Waves of cerebrospinal fluid about every 20 s in non-REM sleep, after neural slow waves and a drop in blood volume, 13 healthy adults: Fultz et al., Science, 1 Nov 2019 (pmc.ncbi.nlm.nih.gov/articles/PMC7309589); sciencenews.org/article/sleep-may-trigger-rhythmic-power-washing-brain",
+  "Waste clearing in people is a hypothesis, still debated: said as such",
+  "Stages, breathing and muscles, memory: nichd.nih.gov/health/topics/sleep/conditioninfo/what-happens",
+  "REM after about 90 min, brain activity close to wakefulness, arms and legs temporarily paralysed, four to six cycles: NINDS Brain Basics: Understanding Sleep"
+ ]
+}

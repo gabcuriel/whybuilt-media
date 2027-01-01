@@ -1,0 +1,30 @@
+{
+ "id": "13_Earth_Stops",
+ "voice": "am_michael",
+ "lines": [
+  "If the Earth suddenly stopped, you would not. At the equator, you would keep going, at a thousand miles an hour.",
+  "Right now, the ground there moves faster than sound. And nobody feels it.",
+  "Because everything moves together. The air. The oceans. Your house.",
+  "Think of a car that brakes hard. The car stops. Your coffee does not.",
+  "Now, stop the whole planet. The ground freezes. But the air keeps racing east, as a thousand mile an hour wind.",
+  "The oceans keep moving too. Giant waves sweep across the land.",
+  "Only near the poles is the ground almost still. There, you would barely feel the stop.",
+  "Then come the slow changes. One day now lasts a whole year. Six months of light. Six months of dark.",
+  "And the oceans start to leave. Today, our spin holds them in a bulge around the equator. About five miles high.",
+  "Without it, the water drifts to the poles. Most of Canada goes under. And one giant continent circles the Earth.",
+  "Could it really happen? No. Nothing we know of could stop the Earth like that.",
+  "It is only slowing down. By about two thousandths of a second, every century. So hold on. You are still spinning."
+ ],
+ "display": {
+  "a thousand": "1,000",
+  "two thousandths": "2 thousandths"
+ },
+ "highlight": [],
+ "sfx": [],
+ "facts": [
+  "Equator about 1,037 mph, everything keeps its speed: astronomy.com/science/what-happens-if-earth-stops-rotating (Feb 2026); space.com/what-would-happen-if-earth-stopped-spinning",
+  "Speed of sound about 767 mph at 20 C",
+  "Oceans to the poles, 8 km bulge, equatorial megacontinent, nearly all of Canada under water, a day as long as a year: esri.com/about/newsroom/arcuser/what-would-happen-if-earth-stopped-spinning (model)",
+  "Day longer by about 1.7 to 1.8 ms per century: scientificamerican.com/article/earth-rotation-summer-solstice ; cordis.europa.eu/article/id/120604"
+ ]
+}
