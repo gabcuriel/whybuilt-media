@@ -1,0 +1,1194 @@
+{
+ "lines": [
+  {
+   "t": 0.21,
+   "d": 4.98,
+   "s": "In deep sleep, a wave of fluid rolls into your brain. Every twenty seconds.",
+   "q": [
+    {
+     "t": 0.21,
+     "d": 3.41,
+     "s": "In deep sleep, a wave of fluid rolls into your brain.",
+     "words": [
+      {
+       "w": "In",
+       "t": 0.21,
+       "e": 0.36
+      },
+      {
+       "w": "deep",
+       "t": 0.36,
+       "e": 0.54
+      },
+      {
+       "w": "sleep,",
+       "t": 0.54,
+       "e": 0.94
+      },
+      {
+       "w": "a",
+       "t": 1.33,
+       "e": 1.44
+      },
+      {
+       "w": "wave",
+       "t": 1.44,
+       "e": 1.7
+      },
+      {
+       "w": "of",
+       "t": 1.7,
+       "e": 1.88
+      },
+      {
+       "w": "fluid",
+       "t": 1.88,
+       "e": 2.28
+      },
+      {
+       "w": "rolls",
+       "t": 2.28,
+       "e": 2.7
+      },
+      {
+       "w": "into",
+       "t": 2.7,
+       "e": 2.96
+      },
+      {
+       "w": "your",
+       "t": 2.96,
+       "e": 3.18
+      },
+      {
+       "w": "brain.",
+       "t": 3.18,
+       "e": 3.62
+      }
+     ]
+    },
+    {
+     "t": 4.11,
+     "d": 1.08,
+     "s": "Every twenty seconds.",
+     "words": [
+      {
+       "w": "Every",
+       "t": 4.11,
+       "e": 4.32
+      },
+      {
+       "w": "twenty",
+       "t": 4.32,
+       "e": 4.66
+      },
+      {
+       "w": "seconds.",
+       "t": 4.66,
+       "e": 5.19
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": 5.77,
+   "d": 4.03,
+   "s": "You feel nothing. But your brain never switches off. It has a night shift.",
+   "q": [
+    {
+     "t": 5.77,
+     "d": 0.76,
+     "s": "You feel nothing.",
+     "words": [
+      {
+       "w": "You",
+       "t": 5.77,
+       "e": 5.86
+      },
+      {
+       "w": "feel",
+       "t": 5.86,
+       "e": 6.1
+      },
+      {
+       "w": "nothing.",
+       "t": 6.1,
+       "e": 6.53
+      }
+     ]
+    },
+    {
+     "t": 6.71,
+     "d": 1.68,
+     "s": "But your brain never switches off.",
+     "words": [
+      {
+       "w": "But",
+       "t": 6.71,
+       "e": 6.8
+      },
+      {
+       "w": "your",
+       "t": 6.8,
+       "e": 6.98
+      },
+      {
+       "w": "brain",
+       "t": 6.98,
+       "e": 7.28
+      },
+      {
+       "w": "never",
+       "t": 7.28,
+       "e": 7.64
+      },
+      {
+       "w": "switches",
+       "t": 7.64,
+       "e": 8.0
+      },
+      {
+       "w": "off.",
+       "t": 8.0,
+       "e": 8.39
+      }
+     ]
+    },
+    {
+     "t": 8.84,
+     "d": 0.96,
+     "s": "It has a night shift.",
+     "words": [
+      {
+       "w": "It",
+       "t": 8.84,
+       "e": 8.92
+      },
+      {
+       "w": "has",
+       "t": 8.92,
+       "e": 9.1
+      },
+      {
+       "w": "a",
+       "t": 9.1,
+       "e": 9.26
+      },
+      {
+       "w": "night",
+       "t": 9.26,
+       "e": 9.44
+      },
+      {
+       "w": "shift.",
+       "t": 9.44,
+       "e": 9.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": 10.58,
+   "d": 3.72,
+   "s": "First, you drift off. Your breathing slows. Your muscles relax.",
+   "q": [
+    {
+     "t": 10.58,
+     "d": 0.98,
+     "s": "First, you drift off.",
+     "words": [
+      {
+       "w": "First,",
+       "t": 10.58,
+       "e": 10.62
+      },
+      {
+       "w": "you",
+       "t": 10.62,
+       "e": 11.02
+      },
+      {
+       "w": "drift",
+       "t": 11.02,
+       "e": 11.28
+      },
+      {
+       "w": "off.",
+       "t": 11.28,
+       "e": 11.56
+      }
+     ]
+    },
+    {
+     "t": 12.02,
+     "d": 0.84,
+     "s": "Your breathing slows.",
+     "words": [
+      {
+       "w": "Your",
+       "t": 12.02,
+       "e": 12.12
+      },
+      {
+       "w": "breathing",
+       "t": 12.12,
+       "e": 12.4
+      },
+      {
+       "w": "slows.",
+       "t": 12.4,
+       "e": 12.86
+      }
+     ]
+    },
+    {
+     "t": 13.14,
+     "d": 1.16,
+     "s": "Your muscles relax.",
+     "words": [
+      {
+       "w": "Your",
+       "t": 13.14,
+       "e": 13.24
+      },
+      {
+       "w": "muscles",
+       "t": 13.24,
+       "e": 13.54
+      },
+      {
+       "w": "relax.",
+       "t": 13.54,
+       "e": 14.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": 14.88,
+   "d": 4.29,
+   "s": "Then, your brain waves change. From fast and messy, to slow and huge.",
+   "q": [
+    {
+     "t": 14.88,
+     "d": 1.61,
+     "s": "Then, your brain waves change.",
+     "words": [
+      {
+       "w": "Then,",
+       "t": 14.88,
+       "e": 14.92
+      },
+      {
+       "w": "your",
+       "t": 14.92,
+       "e": 15.2
+      },
+      {
+       "w": "brain",
+       "t": 15.2,
+       "e": 15.48
+      },
+      {
+       "w": "waves",
+       "t": 15.48,
+       "e": 15.88
+      },
+      {
+       "w": "change.",
+       "t": 15.88,
+       "e": 16.49
+      }
+     ]
+    },
+    {
+     "t": 16.92,
+     "d": 2.25,
+     "s": "From fast and messy, to slow and huge.",
+     "words": [
+      {
+       "w": "From",
+       "t": 16.92,
+       "e": 17.04
+      },
+      {
+       "w": "fast",
+       "t": 17.04,
+       "e": 17.36
+      },
+      {
+       "w": "and",
+       "t": 17.36,
+       "e": 17.58
+      },
+      {
+       "w": "messy,",
+       "t": 17.58,
+       "e": 17.84
+      },
+      {
+       "w": "to",
+       "t": 17.84,
+       "e": 18.14
+      },
+      {
+       "w": "slow",
+       "t": 18.14,
+       "e": 18.44
+      },
+      {
+       "w": "and",
+       "t": 18.44,
+       "e": 18.68
+      },
+      {
+       "w": "huge.",
+       "t": 18.68,
+       "e": 19.17
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": 19.78,
+   "d": 5.82,
+   "s": "Great crowds of brain cells go quiet together. Then they fire together. Again, and again.",
+   "q": [
+    {
+     "t": 19.78,
+     "d": 2.59,
+     "s": "Great crowds of brain cells go quiet together.",
+     "words": [
+      {
+       "w": "Great",
+       "t": 19.78,
+       "e": 19.96
+      },
+      {
+       "w": "crowds",
+       "t": 19.96,
+       "e": 20.3
+      },
+      {
+       "w": "of",
+       "t": 20.3,
+       "e": 20.6
+      },
+      {
+       "w": "brain",
+       "t": 20.6,
+       "e": 20.88
+      },
+      {
+       "w": "cells",
+       "t": 20.88,
+       "e": 21.24
+      },
+      {
+       "w": "go",
+       "t": 21.24,
+       "e": 21.52
+      },
+      {
+       "w": "quiet",
+       "t": 21.52,
+       "e": 21.9
+      },
+      {
+       "w": "together.",
+       "t": 21.9,
+       "e": 22.37
+      }
+     ]
+    },
+    {
+     "t": 22.86,
+     "d": 1.21,
+     "s": "Then they fire together.",
+     "words": [
+      {
+       "w": "Then",
+       "t": 22.86,
+       "e": 23.02
+      },
+      {
+       "w": "they",
+       "t": 23.02,
+       "e": 23.24
+      },
+      {
+       "w": "fire",
+       "t": 23.24,
+       "e": 23.54
+      },
+      {
+       "w": "together.",
+       "t": 23.54,
+       "e": 24.07
+      }
+     ]
+    },
+    {
+     "t": 24.53,
+     "d": 1.07,
+     "s": "Again, and again.",
+     "words": [
+      {
+       "w": "Again,",
+       "t": 24.53,
+       "e": 24.57
+      },
+      {
+       "w": "and",
+       "t": 24.57,
+       "e": 25.22
+      },
+      {
+       "w": "again.",
+       "t": 25.22,
+       "e": 25.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": 26.23,
+   "d": 5.67,
+   "s": "And seconds later, something strange happens. Blood flows out. And clear fluid rushes in.",
+   "q": [
+    {
+     "t": 26.23,
+     "d": 2.35,
+     "s": "And seconds later, something strange happens.",
+     "words": [
+      {
+       "w": "And",
+       "t": 26.23,
+       "e": 26.32
+      },
+      {
+       "w": "seconds",
+       "t": 26.32,
+       "e": 26.62
+      },
+      {
+       "w": "later,",
+       "t": 26.62,
+       "e": 27.12
+      },
+      {
+       "w": "something",
+       "t": 27.12,
+       "e": 27.36
+      },
+      {
+       "w": "strange",
+       "t": 27.36,
+       "e": 27.9
+      },
+      {
+       "w": "happens.",
+       "t": 27.9,
+       "e": 28.58
+      }
+     ]
+    },
+    {
+     "t": 29.02,
+     "d": 0.91,
+     "s": "Blood flows out.",
+     "words": [
+      {
+       "w": "Blood",
+       "t": 29.02,
+       "e": 29.2
+      },
+      {
+       "w": "flows",
+       "t": 29.2,
+       "e": 29.56
+      },
+      {
+       "w": "out.",
+       "t": 29.56,
+       "e": 29.93
+      }
+     ]
+    },
+    {
+     "t": 30.38,
+     "d": 1.52,
+     "s": "And clear fluid rushes in.",
+     "words": [
+      {
+       "w": "And",
+       "t": 30.38,
+       "e": 30.5
+      },
+      {
+       "w": "clear",
+       "t": 30.5,
+       "e": 30.78
+      },
+      {
+       "w": "fluid",
+       "t": 30.78,
+       "e": 31.22
+      },
+      {
+       "w": "rushes",
+       "t": 31.22,
+       "e": 31.6
+      },
+      {
+       "w": "in.",
+       "t": 31.6,
+       "e": 31.9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": 32.5,
+   "d": 7.77,
+   "s": "Scientists first saw these waves in twenty nineteen. They may help rinse away the day's waste. That part, is still being studied.",
+   "q": [
+    {
+     "t": 32.5,
+     "d": 2.86,
+     "s": "Scientists first saw these waves in twenty nineteen.",
+     "words": [
+      {
+       "w": "Scientists",
+       "t": 32.5,
+       "e": 32.98
+      },
+      {
+       "w": "first",
+       "t": 32.98,
+       "e": 33.36
+      },
+      {
+       "w": "saw",
+       "t": 33.36,
+       "e": 33.72
+      },
+      {
+       "w": "these",
+       "t": 33.72,
+       "e": 33.92
+      },
+      {
+       "w": "waves",
+       "t": 33.92,
+       "e": 34.28
+      },
+      {
+       "w": "in",
+       "t": 34.28,
+       "e": 34.48
+      },
+      {
+       "w": "2019.",
+       "t": 34.48,
+       "e": 35.36
+      }
+     ]
+    },
+    {
+     "t": 35.92,
+     "d": 2.03,
+     "s": "They may help rinse away the day's waste.",
+     "words": [
+      {
+       "w": "They",
+       "t": 35.92,
+       "e": 36.0
+      },
+      {
+       "w": "may",
+       "t": 36.0,
+       "e": 36.16
+      },
+      {
+       "w": "help",
+       "t": 36.16,
+       "e": 36.4
+      },
+      {
+       "w": "rinse",
+       "t": 36.4,
+       "e": 36.7
+      },
+      {
+       "w": "away",
+       "t": 36.7,
+       "e": 37.02
+      },
+      {
+       "w": "the",
+       "t": 37.02,
+       "e": 37.22
+      },
+      {
+       "w": "day's",
+       "t": 37.22,
+       "e": 37.56
+      },
+      {
+       "w": "waste.",
+       "t": 37.56,
+       "e": 37.95
+      }
+     ]
+    },
+    {
+     "t": 38.45,
+     "d": 1.82,
+     "s": "That part, is still being studied.",
+     "words": [
+      {
+       "w": "That",
+       "t": 38.45,
+       "e": 38.64
+      },
+      {
+       "w": "part,",
+       "t": 38.64,
+       "e": 39.0
+      },
+      {
+       "w": "is",
+       "t": 39.25,
+       "e": 39.34
+      },
+      {
+       "w": "still",
+       "t": 39.34,
+       "e": 39.58
+      },
+      {
+       "w": "being",
+       "t": 39.58,
+       "e": 39.86
+      },
+      {
+       "w": "studied.",
+       "t": 39.86,
+       "e": 40.27
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": 40.96,
+   "d": 5.04,
+   "s": "Meanwhile, your brain is filing memories. What you learned today, can get stronger tonight.",
+   "q": [
+    {
+     "t": 40.96,
+     "d": 2.36,
+     "s": "Meanwhile, your brain is filing memories.",
+     "words": [
+      {
+       "w": "Meanwhile,",
+       "t": 40.96,
+       "e": 41.0
+      },
+      {
+       "w": "your",
+       "t": 41.0,
+       "e": 41.72
+      },
+      {
+       "w": "brain",
+       "t": 41.72,
+       "e": 42.04
+      },
+      {
+       "w": "is",
+       "t": 42.04,
+       "e": 42.26
+      },
+      {
+       "w": "filing",
+       "t": 42.26,
+       "e": 42.66
+      },
+      {
+       "w": "memories.",
+       "t": 42.66,
+       "e": 43.32
+      }
+     ]
+    },
+    {
+     "t": 43.77,
+     "d": 2.23,
+     "s": "What you learned today, can get stronger tonight.",
+     "words": [
+      {
+       "w": "What",
+       "t": 43.77,
+       "e": 43.86
+      },
+      {
+       "w": "you",
+       "t": 43.86,
+       "e": 44.02
+      },
+      {
+       "w": "learned",
+       "t": 44.02,
+       "e": 44.22
+      },
+      {
+       "w": "today,",
+       "t": 44.22,
+       "e": 44.69
+      },
+      {
+       "w": "can",
+       "t": 44.85,
+       "e": 44.96
+      },
+      {
+       "w": "get",
+       "t": 44.96,
+       "e": 45.14
+      },
+      {
+       "w": "stronger",
+       "t": 45.14,
+       "e": 45.58
+      },
+      {
+       "w": "tonight.",
+       "t": 45.58,
+       "e": 46.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": 46.61,
+   "d": 6.43,
+   "s": "Then, about ninety minutes in, everything flips. Your eyes dart around. And your brain looks almost awake.",
+   "q": [
+    {
+     "t": 46.61,
+     "d": 2.49,
+     "s": "Then, about ninety minutes in, everything flips.",
+     "words": [
+      {
+       "w": "Then,",
+       "t": 46.61,
+       "e": 46.65
+      },
+      {
+       "w": "about",
+       "t": 46.65,
+       "e": 47.06
+      },
+      {
+       "w": "90",
+       "t": 47.06,
+       "e": 47.48
+      },
+      {
+       "w": "minutes",
+       "t": 47.48,
+       "e": 47.74
+      },
+      {
+       "w": "in,",
+       "t": 47.74,
+       "e": 48.04
+      },
+      {
+       "w": "everything",
+       "t": 48.04,
+       "e": 48.4
+      },
+      {
+       "w": "flips.",
+       "t": 48.4,
+       "e": 49.1
+      }
+     ]
+    },
+    {
+     "t": 49.54,
+     "d": 1.3,
+     "s": "Your eyes dart around.",
+     "words": [
+      {
+       "w": "Your",
+       "t": 49.54,
+       "e": 49.66
+      },
+      {
+       "w": "eyes",
+       "t": 49.66,
+       "e": 50.0
+      },
+      {
+       "w": "dart",
+       "t": 50.0,
+       "e": 50.36
+      },
+      {
+       "w": "around.",
+       "t": 50.36,
+       "e": 50.84
+      }
+     ]
+    },
+    {
+     "t": 50.99,
+     "d": 2.05,
+     "s": "And your brain looks almost awake.",
+     "words": [
+      {
+       "w": "And",
+       "t": 50.99,
+       "e": 51.48
+      },
+      {
+       "w": "your",
+       "t": 51.48,
+       "e": 51.62
+      },
+      {
+       "w": "brain",
+       "t": 51.62,
+       "e": 51.94
+      },
+      {
+       "w": "looks",
+       "t": 51.94,
+       "e": 52.24
+      },
+      {
+       "w": "almost",
+       "t": 52.24,
+       "e": 52.66
+      },
+      {
+       "w": "awake.",
+       "t": 52.66,
+       "e": 53.04
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": 53.76,
+   "d": 4.67,
+   "s": "You are dreaming. But your arms and legs are switched off, so you do not act it out.",
+   "q": [
+    {
+     "t": 53.76,
+     "d": 0.77,
+     "s": "You are dreaming.",
+     "words": [
+      {
+       "w": "You",
+       "t": 53.76,
+       "e": 53.9
+      },
+      {
+       "w": "are",
+       "t": 53.9,
+       "e": 54.06
+      },
+      {
+       "w": "dreaming.",
+       "t": 54.06,
+       "e": 54.53
+      }
+     ]
+    },
+    {
+     "t": 55.09,
+     "d": 3.34,
+     "s": "But your arms and legs are switched off, so you do not act it out.",
+     "words": [
+      {
+       "w": "But",
+       "t": 55.09,
+       "e": 55.16
+      },
+      {
+       "w": "your",
+       "t": 55.16,
+       "e": 55.34
+      },
+      {
+       "w": "arms",
+       "t": 55.34,
+       "e": 55.74
+      },
+      {
+       "w": "and",
+       "t": 55.74,
+       "e": 55.96
+      },
+      {
+       "w": "legs",
+       "t": 55.96,
+       "e": 56.2
+      },
+      {
+       "w": "are",
+       "t": 56.2,
+       "e": 56.4
+      },
+      {
+       "w": "switched",
+       "t": 56.4,
+       "e": 56.7
+      },
+      {
+       "w": "off,",
+       "t": 56.7,
+       "e": 57.06
+      },
+      {
+       "w": "so",
+       "t": 57.06,
+       "e": 57.34
+      },
+      {
+       "w": "you",
+       "t": 57.34,
+       "e": 57.54
+      },
+      {
+       "w": "do",
+       "t": 57.54,
+       "e": 57.66
+      },
+      {
+       "w": "not",
+       "t": 57.66,
+       "e": 57.86
+      },
+      {
+       "w": "act",
+       "t": 57.86,
+       "e": 58.16
+      },
+      {
+       "w": "it",
+       "t": 58.16,
+       "e": 58.28
+      },
+      {
+       "w": "out.",
+       "t": 58.28,
+       "e": 58.43
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": 59.03,
+   "d": 3.57,
+   "s": "Then the cycle starts again. Four to six times, every night.",
+   "q": [
+    {
+     "t": 59.03,
+     "d": 1.44,
+     "s": "Then the cycle starts again.",
+     "words": [
+      {
+       "w": "Then",
+       "t": 59.03,
+       "e": 59.2
+      },
+      {
+       "w": "the",
+       "t": 59.2,
+       "e": 59.36
+      },
+      {
+       "w": "cycle",
+       "t": 59.36,
+       "e": 59.64
+      },
+      {
+       "w": "starts",
+       "t": 59.64,
+       "e": 60.0
+      },
+      {
+       "w": "again.",
+       "t": 60.0,
+       "e": 60.47
+      }
+     ]
+    },
+    {
+     "t": 60.9,
+     "d": 1.7,
+     "s": "Four to six times, every night.",
+     "words": [
+      {
+       "w": "Four",
+       "t": 60.9,
+       "e": 61.04
+      },
+      {
+       "w": "to",
+       "t": 61.04,
+       "e": 61.18
+      },
+      {
+       "w": "six",
+       "t": 61.18,
+       "e": 61.4
+      },
+      {
+       "w": "times,",
+       "t": 61.4,
+       "e": 61.88
+      },
+      {
+       "w": "every",
+       "t": 61.88,
+       "e": 62.3
+      },
+      {
+       "w": "night.",
+       "t": 62.3,
+       "e": 62.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": 63.18,
+   "d": 4.66,
+   "s": "So sleep is not your brain turning off. It is the night shift, getting to work.",
+   "q": [
+    {
+     "t": 63.18,
+     "d": 2.05,
+     "s": "So sleep is not your brain turning off.",
+     "words": [
+      {
+       "w": "So",
+       "t": 63.18,
+       "e": 63.34
+      },
+      {
+       "w": "sleep",
+       "t": 63.34,
+       "e": 63.68
+      },
+      {
+       "w": "is",
+       "t": 63.68,
+       "e": 63.88
+      },
+      {
+       "w": "not",
+       "t": 63.88,
+       "e": 64.08
+      },
+      {
+       "w": "your",
+       "t": 64.08,
+       "e": 64.28
+      },
+      {
+       "w": "brain",
+       "t": 64.28,
+       "e": 64.64
+      },
+      {
+       "w": "turning",
+       "t": 64.64,
+       "e": 64.92
+      },
+      {
+       "w": "off.",
+       "t": 64.92,
+       "e": 65.23
+      }
+     ]
+    },
+    {
+     "t": 65.85,
+     "d": 1.99,
+     "s": "It is the night shift, getting to work.",
+     "words": [
+      {
+       "w": "It",
+       "t": 65.85,
+       "e": 65.94
+      },
+      {
+       "w": "is",
+       "t": 65.94,
+       "e": 66.04
+      },
+      {
+       "w": "the",
+       "t": 66.04,
+       "e": 66.22
+      },
+      {
+       "w": "night",
+       "t": 66.22,
+       "e": 66.44
+      },
+      {
+       "w": "shift,",
+       "t": 66.44,
+       "e": 66.9
+      },
+      {
+       "w": "getting",
+       "t": 67.14,
+       "e": 67.36
+      },
+      {
+       "w": "to",
+       "t": 67.36,
+       "e": 67.62
+      },
+      {
+       "w": "work.",
+       "t": 67.62,
+       "e": 67.84
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "total": 68.41,
+ "highlight": [],
+ "timing": {
+  "method": "whisper",
+  "words_heard": 0.983,
+  "not_heard": [
+   "twenty",
+   "nineteen.",
+   "learned"
+  ]
+ }
+}

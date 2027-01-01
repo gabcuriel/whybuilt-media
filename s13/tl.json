@@ -1,0 +1,1342 @@
+{
+ "lines": [
+  {
+   "t": 0.21,
+   "d": 6.12,
+   "s": "If the Earth suddenly stopped, you would not. At the equator, you would keep going, at a thousand miles an hour.",
+   "q": [
+    {
+     "t": 0.21,
+     "d": 1.97,
+     "s": "If the Earth suddenly stopped, you would not.",
+     "words": [
+      {
+       "w": "If",
+       "t": 0.21,
+       "e": 0.3
+      },
+      {
+       "w": "the",
+       "t": 0.3,
+       "e": 0.44
+      },
+      {
+       "w": "Earth",
+       "t": 0.44,
+       "e": 0.64
+      },
+      {
+       "w": "suddenly",
+       "t": 0.64,
+       "e": 1.06
+      },
+      {
+       "w": "stopped,",
+       "t": 1.06,
+       "e": 1.47
+      },
+      {
+       "w": "you",
+       "t": 1.56,
+       "e": 1.74
+      },
+      {
+       "w": "would",
+       "t": 1.74,
+       "e": 1.9
+      },
+      {
+       "w": "not.",
+       "t": 1.9,
+       "e": 2.18
+      }
+     ]
+    },
+    {
+     "t": 2.83,
+     "d": 3.5,
+     "s": "At the equator, you would keep going, at a thousand miles an hour.",
+     "words": [
+      {
+       "w": "At",
+       "t": 2.83,
+       "e": 2.92
+      },
+      {
+       "w": "the",
+       "t": 2.92,
+       "e": 3.06
+      },
+      {
+       "w": "equator,",
+       "t": 3.06,
+       "e": 3.48
+      },
+      {
+       "w": "you",
+       "t": 3.68,
+       "e": 3.72
+      },
+      {
+       "w": "would",
+       "t": 3.72,
+       "e": 3.84
+      },
+      {
+       "w": "keep",
+       "t": 3.84,
+       "e": 4.02
+      },
+      {
+       "w": "going,",
+       "t": 4.02,
+       "e": 4.57
+      },
+      {
+       "w": "at",
+       "t": 4.74,
+       "e": 4.82
+      },
+      {
+       "w": "1,000",
+       "t": 4.82,
+       "e": 5.32
+      },
+      {
+       "w": "miles",
+       "t": 5.32,
+       "e": 5.68
+      },
+      {
+       "w": "an",
+       "t": 5.68,
+       "e": 5.96
+      },
+      {
+       "w": "hour.",
+       "t": 5.96,
+       "e": 6.33
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": 6.9,
+   "d": 4.03,
+   "s": "Right now, the ground there moves faster than sound. And nobody feels it.",
+   "q": [
+    {
+     "t": 6.9,
+     "d": 2.6,
+     "s": "Right now, the ground there moves faster than sound.",
+     "words": [
+      {
+       "w": "Right",
+       "t": 6.9,
+       "e": 7.08
+      },
+      {
+       "w": "now,",
+       "t": 7.08,
+       "e": 7.12
+      },
+      {
+       "w": "the",
+       "t": 7.12,
+       "e": 7.58
+      },
+      {
+       "w": "ground",
+       "t": 7.58,
+       "e": 7.82
+      },
+      {
+       "w": "there",
+       "t": 7.82,
+       "e": 8.04
+      },
+      {
+       "w": "moves",
+       "t": 8.04,
+       "e": 8.32
+      },
+      {
+       "w": "faster",
+       "t": 8.32,
+       "e": 8.66
+      },
+      {
+       "w": "than",
+       "t": 8.66,
+       "e": 8.96
+      },
+      {
+       "w": "sound.",
+       "t": 8.96,
+       "e": 9.5
+      }
+     ]
+    },
+    {
+     "t": 9.94,
+     "d": 0.99,
+     "s": "And nobody feels it.",
+     "words": [
+      {
+       "w": "And",
+       "t": 9.94,
+       "e": 10.04
+      },
+      {
+       "w": "nobody",
+       "t": 10.04,
+       "e": 10.28
+      },
+      {
+       "w": "feels",
+       "t": 10.28,
+       "e": 10.72
+      },
+      {
+       "w": "it.",
+       "t": 10.72,
+       "e": 10.93
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": 11.5,
+   "d": 3.91,
+   "s": "Because everything moves together. The air. The oceans. Your house.",
+   "q": [
+    {
+     "t": 11.5,
+     "d": 1.5,
+     "s": "Because everything moves together.",
+     "words": [
+      {
+       "w": "Because",
+       "t": 11.5,
+       "e": 11.68
+      },
+      {
+       "w": "everything",
+       "t": 11.68,
+       "e": 12.08
+      },
+      {
+       "w": "moves",
+       "t": 12.08,
+       "e": 12.52
+      },
+      {
+       "w": "together.",
+       "t": 12.52,
+       "e": 13.0
+      }
+     ]
+    },
+    {
+     "t": 13.4,
+     "d": 0.51,
+     "s": "The air.",
+     "words": [
+      {
+       "w": "The",
+       "t": 13.4,
+       "e": 13.48
+      },
+      {
+       "w": "air.",
+       "t": 13.48,
+       "e": 13.91
+      }
+     ]
+    },
+    {
+     "t": 14.02,
+     "d": 0.56,
+     "s": "The oceans.",
+     "words": [
+      {
+       "w": "The",
+       "t": 14.02,
+       "e": 14.12
+      },
+      {
+       "w": "oceans.",
+       "t": 14.12,
+       "e": 14.58
+      }
+     ]
+    },
+    {
+     "t": 14.8,
+     "d": 0.61,
+     "s": "Your house.",
+     "words": [
+      {
+       "w": "Your",
+       "t": 14.8,
+       "e": 14.9
+      },
+      {
+       "w": "house.",
+       "t": 14.9,
+       "e": 15.41
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": 16.0,
+   "d": 4.04,
+   "s": "Think of a car that brakes hard. The car stops. Your coffee does not.",
+   "q": [
+    {
+     "t": 16.0,
+     "d": 1.56,
+     "s": "Think of a car that brakes hard.",
+     "words": [
+      {
+       "w": "Think",
+       "t": 16.0,
+       "e": 16.1
+      },
+      {
+       "w": "of",
+       "t": 16.1,
+       "e": 16.22
+      },
+      {
+       "w": "a",
+       "t": 16.22,
+       "e": 16.4
+      },
+      {
+       "w": "car",
+       "t": 16.4,
+       "e": 16.58
+      },
+      {
+       "w": "that",
+       "t": 16.58,
+       "e": 16.84
+      },
+      {
+       "w": "brakes",
+       "t": 16.84,
+       "e": 17.08
+      },
+      {
+       "w": "hard.",
+       "t": 17.08,
+       "e": 17.56
+      }
+     ]
+    },
+    {
+     "t": 17.78,
+     "d": 0.89,
+     "s": "The car stops.",
+     "words": [
+      {
+       "w": "The",
+       "t": 17.78,
+       "e": 17.86
+      },
+      {
+       "w": "car",
+       "t": 17.86,
+       "e": 18.08
+      },
+      {
+       "w": "stops.",
+       "t": 18.08,
+       "e": 18.67
+      }
+     ]
+    },
+    {
+     "t": 18.97,
+     "d": 1.07,
+     "s": "Your coffee does not.",
+     "words": [
+      {
+       "w": "Your",
+       "t": 18.97,
+       "e": 19.08
+      },
+      {
+       "w": "coffee",
+       "t": 19.08,
+       "e": 19.5
+      },
+      {
+       "w": "does",
+       "t": 19.5,
+       "e": 19.74
+      },
+      {
+       "w": "not.",
+       "t": 19.74,
+       "e": 20.04
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": 20.66,
+   "d": 7.3,
+   "s": "Now, stop the whole planet. The ground freezes. But the air keeps racing east, as a thousand mile an hour wind.",
+   "q": [
+    {
+     "t": 20.66,
+     "d": 1.31,
+     "s": "Now, stop the whole planet.",
+     "words": [
+      {
+       "w": "Now,",
+       "t": 20.66,
+       "e": 20.7
+      },
+      {
+       "w": "stop",
+       "t": 20.7,
+       "e": 21.14
+      },
+      {
+       "w": "the",
+       "t": 21.14,
+       "e": 21.34
+      },
+      {
+       "w": "whole",
+       "t": 21.34,
+       "e": 21.54
+      },
+      {
+       "w": "planet.",
+       "t": 21.54,
+       "e": 21.97
+      }
+     ]
+    },
+    {
+     "t": 22.38,
+     "d": 1.11,
+     "s": "The ground freezes.",
+     "words": [
+      {
+       "w": "The",
+       "t": 22.38,
+       "e": 22.48
+      },
+      {
+       "w": "ground",
+       "t": 22.48,
+       "e": 22.78
+      },
+      {
+       "w": "freezes.",
+       "t": 22.78,
+       "e": 23.49
+      }
+     ]
+    },
+    {
+     "t": 23.95,
+     "d": 4.01,
+     "s": "But the air keeps racing east, as a thousand mile an hour wind.",
+     "words": [
+      {
+       "w": "But",
+       "t": 23.95,
+       "e": 24.02
+      },
+      {
+       "w": "the",
+       "t": 24.02,
+       "e": 24.16
+      },
+      {
+       "w": "air",
+       "t": 24.16,
+       "e": 24.4
+      },
+      {
+       "w": "keeps",
+       "t": 24.4,
+       "e": 24.64
+      },
+      {
+       "w": "racing",
+       "t": 24.64,
+       "e": 25.14
+      },
+      {
+       "w": "east,",
+       "t": 25.14,
+       "e": 25.55
+      },
+      {
+       "w": "as",
+       "t": 25.69,
+       "e": 25.8
+      },
+      {
+       "w": "1,000",
+       "t": 25.8,
+       "e": 26.36
+      },
+      {
+       "w": "mile",
+       "t": 26.36,
+       "e": 26.84
+      },
+      {
+       "w": "an",
+       "t": 26.84,
+       "e": 27.06
+      },
+      {
+       "w": "hour",
+       "t": 27.06,
+       "e": 27.4
+      },
+      {
+       "w": "wind.",
+       "t": 27.4,
+       "e": 27.96
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": 28.53,
+   "d": 3.94,
+   "s": "The oceans keep moving too. Giant waves sweep across the land.",
+   "q": [
+    {
+     "t": 28.53,
+     "d": 1.43,
+     "s": "The oceans keep moving too.",
+     "words": [
+      {
+       "w": "The",
+       "t": 28.53,
+       "e": 28.6
+      },
+      {
+       "w": "oceans",
+       "t": 28.6,
+       "e": 28.98
+      },
+      {
+       "w": "keep",
+       "t": 28.98,
+       "e": 29.28
+      },
+      {
+       "w": "moving",
+       "t": 29.28,
+       "e": 29.58
+      },
+      {
+       "w": "too.",
+       "t": 29.58,
+       "e": 29.96
+      }
+     ]
+    },
+    {
+     "t": 30.45,
+     "d": 2.02,
+     "s": "Giant waves sweep across the land.",
+     "words": [
+      {
+       "w": "Giant",
+       "t": 30.45,
+       "e": 30.76
+      },
+      {
+       "w": "waves",
+       "t": 30.76,
+       "e": 31.14
+      },
+      {
+       "w": "sweep",
+       "t": 31.14,
+       "e": 31.48
+      },
+      {
+       "w": "across",
+       "t": 31.48,
+       "e": 31.8
+      },
+      {
+       "w": "the",
+       "t": 31.8,
+       "e": 32.04
+      },
+      {
+       "w": "land.",
+       "t": 32.04,
+       "e": 32.47
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": 33.04,
+   "d": 5.2,
+   "s": "Only near the poles is the ground almost still. There, you would barely feel the stop.",
+   "q": [
+    {
+     "t": 33.04,
+     "d": 2.49,
+     "s": "Only near the poles is the ground almost still.",
+     "words": [
+      {
+       "w": "Only",
+       "t": 33.04,
+       "e": 33.26
+      },
+      {
+       "w": "near",
+       "t": 33.26,
+       "e": 33.46
+      },
+      {
+       "w": "the",
+       "t": 33.46,
+       "e": 33.68
+      },
+      {
+       "w": "poles",
+       "t": 33.68,
+       "e": 33.96
+      },
+      {
+       "w": "is",
+       "t": 33.96,
+       "e": 34.24
+      },
+      {
+       "w": "the",
+       "t": 34.24,
+       "e": 34.42
+      },
+      {
+       "w": "ground",
+       "t": 34.42,
+       "e": 34.7
+      },
+      {
+       "w": "almost",
+       "t": 34.7,
+       "e": 35.08
+      },
+      {
+       "w": "still.",
+       "t": 35.08,
+       "e": 35.53
+      }
+     ]
+    },
+    {
+     "t": 36.06,
+     "d": 2.18,
+     "s": "There, you would barely feel the stop.",
+     "words": [
+      {
+       "w": "There,",
+       "t": 36.06,
+       "e": 36.36
+      },
+      {
+       "w": "you",
+       "t": 36.7,
+       "e": 36.82
+      },
+      {
+       "w": "would",
+       "t": 36.82,
+       "e": 37.0
+      },
+      {
+       "w": "barely",
+       "t": 37.0,
+       "e": 37.32
+      },
+      {
+       "w": "feel",
+       "t": 37.32,
+       "e": 37.7
+      },
+      {
+       "w": "the",
+       "t": 37.7,
+       "e": 37.94
+      },
+      {
+       "w": "stop.",
+       "t": 37.94,
+       "e": 38.24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": 38.93,
+   "d": 6.41,
+   "s": "Then come the slow changes. One day now lasts a whole year. Six months of light. Six months of dark.",
+   "q": [
+    {
+     "t": 38.93,
+     "d": 1.5,
+     "s": "Then come the slow changes.",
+     "words": [
+      {
+       "w": "Then",
+       "t": 38.93,
+       "e": 39.1
+      },
+      {
+       "w": "come",
+       "t": 39.1,
+       "e": 39.3
+      },
+      {
+       "w": "the",
+       "t": 39.3,
+       "e": 39.48
+      },
+      {
+       "w": "slow",
+       "t": 39.48,
+       "e": 39.74
+      },
+      {
+       "w": "changes.",
+       "t": 39.74,
+       "e": 40.43
+      }
+     ]
+    },
+    {
+     "t": 40.87,
+     "d": 1.79,
+     "s": "One day now lasts a whole year.",
+     "words": [
+      {
+       "w": "One",
+       "t": 40.87,
+       "e": 41.06
+      },
+      {
+       "w": "day",
+       "t": 41.06,
+       "e": 41.28
+      },
+      {
+       "w": "now",
+       "t": 41.28,
+       "e": 41.58
+      },
+      {
+       "w": "lasts",
+       "t": 41.58,
+       "e": 41.88
+      },
+      {
+       "w": "a",
+       "t": 41.88,
+       "e": 42.06
+      },
+      {
+       "w": "whole",
+       "t": 42.06,
+       "e": 42.26
+      },
+      {
+       "w": "year.",
+       "t": 42.26,
+       "e": 42.66
+      }
+     ]
+    },
+    {
+     "t": 43.02,
+     "d": 1.02,
+     "s": "Six months of light.",
+     "words": [
+      {
+       "w": "Six",
+       "t": 43.02,
+       "e": 43.24
+      },
+      {
+       "w": "months",
+       "t": 43.24,
+       "e": 43.5
+      },
+      {
+       "w": "of",
+       "t": 43.5,
+       "e": 43.72
+      },
+      {
+       "w": "light.",
+       "t": 43.72,
+       "e": 44.04
+      }
+     ]
+    },
+    {
+     "t": 44.35,
+     "d": 0.99,
+     "s": "Six months of dark.",
+     "words": [
+      {
+       "w": "Six",
+       "t": 44.35,
+       "e": 44.58
+      },
+      {
+       "w": "months",
+       "t": 44.58,
+       "e": 44.86
+      },
+      {
+       "w": "of",
+       "t": 44.86,
+       "e": 45.06
+      },
+      {
+       "w": "dark.",
+       "t": 45.06,
+       "e": 45.34
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": 46.06,
+   "d": 6.91,
+   "s": "And the oceans start to leave. Today, our spin holds them in a bulge around the equator. About five miles high.",
+   "q": [
+    {
+     "t": 46.06,
+     "d": 1.37,
+     "s": "And the oceans start to leave.",
+     "words": [
+      {
+       "w": "And",
+       "t": 46.06,
+       "e": 46.16
+      },
+      {
+       "w": "the",
+       "t": 46.16,
+       "e": 46.28
+      },
+      {
+       "w": "oceans",
+       "t": 46.28,
+       "e": 46.62
+      },
+      {
+       "w": "start",
+       "t": 46.62,
+       "e": 46.96
+      },
+      {
+       "w": "to",
+       "t": 46.96,
+       "e": 47.16
+      },
+      {
+       "w": "leave.",
+       "t": 47.16,
+       "e": 47.43
+      }
+     ]
+    },
+    {
+     "t": 48.05,
+     "d": 3.05,
+     "s": "Today, our spin holds them in a bulge around the equator.",
+     "words": [
+      {
+       "w": "Today,",
+       "t": 48.05,
+       "e": 48.09
+      },
+      {
+       "w": "our",
+       "t": 48.09,
+       "e": 48.68
+      },
+      {
+       "w": "spin",
+       "t": 48.68,
+       "e": 48.96
+      },
+      {
+       "w": "holds",
+       "t": 48.96,
+       "e": 49.3
+      },
+      {
+       "w": "them",
+       "t": 49.3,
+       "e": 49.54
+      },
+      {
+       "w": "in",
+       "t": 49.54,
+       "e": 49.64
+      },
+      {
+       "w": "a",
+       "t": 49.64,
+       "e": 49.76
+      },
+      {
+       "w": "bulge",
+       "t": 49.76,
+       "e": 50.16
+      },
+      {
+       "w": "around",
+       "t": 50.16,
+       "e": 50.44
+      },
+      {
+       "w": "the",
+       "t": 50.44,
+       "e": 50.62
+      },
+      {
+       "w": "equator.",
+       "t": 50.62,
+       "e": 51.1
+      }
+     ]
+    },
+    {
+     "t": 51.56,
+     "d": 1.41,
+     "s": "About five miles high.",
+     "words": [
+      {
+       "w": "About",
+       "t": 51.56,
+       "e": 51.78
+      },
+      {
+       "w": "five",
+       "t": 51.78,
+       "e": 52.2
+      },
+      {
+       "w": "miles",
+       "t": 52.2,
+       "e": 52.6
+      },
+      {
+       "w": "high.",
+       "t": 52.6,
+       "e": 52.97
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": 53.54,
+   "d": 6.98,
+   "s": "Without it, the water drifts to the poles. Most of Canada goes under. And one giant continent circles the Earth.",
+   "q": [
+    {
+     "t": 53.54,
+     "d": 2.23,
+     "s": "Without it, the water drifts to the poles.",
+     "words": [
+      {
+       "w": "Without",
+       "t": 53.54,
+       "e": 53.84
+      },
+      {
+       "w": "it,",
+       "t": 53.84,
+       "e": 53.88
+      },
+      {
+       "w": "the",
+       "t": 53.88,
+       "e": 54.24
+      },
+      {
+       "w": "water",
+       "t": 54.24,
+       "e": 54.5
+      },
+      {
+       "w": "drifts",
+       "t": 54.5,
+       "e": 54.9
+      },
+      {
+       "w": "to",
+       "t": 54.9,
+       "e": 55.12
+      },
+      {
+       "w": "the",
+       "t": 55.12,
+       "e": 55.22
+      },
+      {
+       "w": "poles.",
+       "t": 55.22,
+       "e": 55.77
+      }
+     ]
+    },
+    {
+     "t": 56.23,
+     "d": 1.46,
+     "s": "Most of Canada goes under.",
+     "words": [
+      {
+       "w": "Most",
+       "t": 56.23,
+       "e": 56.4
+      },
+      {
+       "w": "of",
+       "t": 56.4,
+       "e": 56.56
+      },
+      {
+       "w": "Canada",
+       "t": 56.56,
+       "e": 56.94
+      },
+      {
+       "w": "goes",
+       "t": 56.94,
+       "e": 57.26
+      },
+      {
+       "w": "under.",
+       "t": 57.26,
+       "e": 57.69
+      }
+     ]
+    },
+    {
+     "t": 58.13,
+     "d": 2.39,
+     "s": "And one giant continent circles the Earth.",
+     "words": [
+      {
+       "w": "And",
+       "t": 58.13,
+       "e": 58.24
+      },
+      {
+       "w": "one",
+       "t": 58.24,
+       "e": 58.52
+      },
+      {
+       "w": "giant",
+       "t": 58.52,
+       "e": 58.98
+      },
+      {
+       "w": "continent",
+       "t": 58.98,
+       "e": 59.42
+      },
+      {
+       "w": "circles",
+       "t": 59.42,
+       "e": 59.82
+      },
+      {
+       "w": "the",
+       "t": 59.82,
+       "e": 60.14
+      },
+      {
+       "w": "Earth.",
+       "t": 60.14,
+       "e": 60.52
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": 61.13,
+   "d": 4.24,
+   "s": "Could it really happen? No. Nothing we know of could stop the Earth like that.",
+   "q": [
+    {
+     "t": 61.13,
+     "d": 0.98,
+     "s": "Could it really happen?",
+     "words": [
+      {
+       "w": "Could",
+       "t": 61.13,
+       "e": 61.22
+      },
+      {
+       "w": "it",
+       "t": 61.22,
+       "e": 61.34
+      },
+      {
+       "w": "really",
+       "t": 61.34,
+       "e": 61.6
+      },
+      {
+       "w": "happen?",
+       "t": 61.6,
+       "e": 62.11
+      }
+     ]
+    },
+    {
+     "t": 62.52,
+     "d": 0.35,
+     "s": "No.",
+     "words": [
+      {
+       "w": "No.",
+       "t": 62.52,
+       "e": 62.87
+      }
+     ]
+    },
+    {
+     "t": 63.21,
+     "d": 2.16,
+     "s": "Nothing we know of could stop the Earth like that.",
+     "words": [
+      {
+       "w": "Nothing",
+       "t": 63.21,
+       "e": 63.52
+      },
+      {
+       "w": "we",
+       "t": 63.52,
+       "e": 63.72
+      },
+      {
+       "w": "know",
+       "t": 63.72,
+       "e": 63.9
+      },
+      {
+       "w": "of",
+       "t": 63.9,
+       "e": 64.04
+      },
+      {
+       "w": "could",
+       "t": 64.04,
+       "e": 64.16
+      },
+      {
+       "w": "stop",
+       "t": 64.16,
+       "e": 64.48
+      },
+      {
+       "w": "the",
+       "t": 64.48,
+       "e": 64.66
+      },
+      {
+       "w": "Earth",
+       "t": 64.66,
+       "e": 64.84
+      },
+      {
+       "w": "like",
+       "t": 64.84,
+       "e": 65.1
+      },
+      {
+       "w": "that.",
+       "t": 65.1,
+       "e": 65.37
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": 65.97,
+   "d": 6.97,
+   "s": "It is only slowing down. By about two thousandths of a second, every century. So hold on. You are still spinning.",
+   "q": [
+    {
+     "t": 65.97,
+     "d": 1.34,
+     "s": "It is only slowing down.",
+     "words": [
+      {
+       "w": "It",
+       "t": 65.97,
+       "e": 66.06
+      },
+      {
+       "w": "is",
+       "t": 66.06,
+       "e": 66.16
+      },
+      {
+       "w": "only",
+       "t": 66.16,
+       "e": 66.46
+      },
+      {
+       "w": "slowing",
+       "t": 66.46,
+       "e": 66.82
+      },
+      {
+       "w": "down.",
+       "t": 66.82,
+       "e": 67.31
+      }
+     ]
+    },
+    {
+     "t": 67.91,
+     "d": 2.69,
+     "s": "By about two thousandths of a second, every century.",
+     "words": [
+      {
+       "w": "By",
+       "t": 67.91,
+       "e": 68.02
+      },
+      {
+       "w": "about",
+       "t": 68.02,
+       "e": 68.28
+      },
+      {
+       "w": "2 thousandths",
+       "t": 68.28,
+       "e": 69.08
+      },
+      {
+       "w": "of",
+       "t": 69.08,
+       "e": 69.16
+      },
+      {
+       "w": "a",
+       "t": 69.16,
+       "e": 69.32
+      },
+      {
+       "w": "second,",
+       "t": 69.32,
+       "e": 69.6
+      },
+      {
+       "w": "every",
+       "t": 69.6,
+       "e": 69.92
+      },
+      {
+       "w": "century.",
+       "t": 69.92,
+       "e": 70.6
+      }
+     ]
+    },
+    {
+     "t": 70.89,
+     "d": 0.87,
+     "s": "So hold on.",
+     "words": [
+      {
+       "w": "So",
+       "t": 70.89,
+       "e": 71.08
+      },
+      {
+       "w": "hold",
+       "t": 71.08,
+       "e": 71.32
+      },
+      {
+       "w": "on.",
+       "t": 71.32,
+       "e": 71.76
+      }
+     ]
+    },
+    {
+     "t": 72.1,
+     "d": 0.84,
+     "s": "You are still spinning.",
+     "words": [
+      {
+       "w": "You",
+       "t": 72.1,
+       "e": 72.2
+      },
+      {
+       "w": "are",
+       "t": 72.2,
+       "e": 72.34
+      },
+      {
+       "w": "still",
+       "t": 72.34,
+       "e": 72.6
+      },
+      {
+       "w": "spinning.",
+       "t": 72.6,
+       "e": 72.94
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "total": 73.47,
+ "highlight": [],
+ "timing": {
+  "method": "whisper",
+  "words_heard": 0.995,
+  "not_heard": [
+   "brakes"
+  ]
+ }
+}
